@@ -13,15 +13,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: astral-sh/setup-uv@v6
       - run: uv run pytest -m live
       - if: ${{ !cancelled() }}
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           [ -f results/matrix.jsonl ] || exit 0
           day=$(date -u +%F)
           cat results/matrix.jsonl >> "results/$day.jsonl"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "results/$day.jsonl"
           git commit -m "results: $day"
           git push
+      - if: ${{ !cancelled() }}
+        run: |
+          uv run python -m vo_conformance.export
+          git add export/vo_conformance.json
+          git diff --cached --quiet || { git commit -m "export: $(date -u +%F)"; git push; }

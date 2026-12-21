@@ -12,6 +12,8 @@ Each row is a JSON object with `client`, `service`, `behaviour`, `outcome` and a
 
 `.github/workflows/daily.yml` runs the live checks at 11:00 UTC each day and commits the rows to `results/<YYYY-MM-DD>.jsonl`. One row is one client's outcome on one behaviour against one service on that date (UTC), with the fields above.
 
+After the results, the same run writes the rows of the last 30 UTC days, each behaviour's description and the time of the newest results commit to `export/vo_conformance.json` and commits it.
+
 ## Async jobs (UWS 1.1)
 
 Behaviour `async_jobs`: pyvo (`AsyncTAPJob`) and astroquery (`TapPlus`) each submit an async TAP query to CADC, IRSA, ARI and MAST, wait for the job to end and fetch its result.

@@ -1,0 +1,4 @@
+{"client": "pyvo", "service": "ARI", "behaviour": "async_jobs", "outcome": "fail", "note": "timeout after 120 s"}
+
+{"client": "astroquery", "service": "ARI", "behaviour": "async_jobs", "outcome": "pass"}
+{"client": "astroquery", "service": "MAST", "behaviour": "error_documents", "outcome": "service down", "note": "HTTP 503"}

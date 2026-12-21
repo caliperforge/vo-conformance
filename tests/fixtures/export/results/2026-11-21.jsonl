@@ -1,0 +1,2 @@
+{"client": "pyvo", "service": "CADC", "behaviour": "error_documents", "outcome": "pass"}
+{"client": "astroquery", "service": "CADC", "behaviour": "error_documents", "outcome": "fail", "note": "HTTPError: Error 400: "}

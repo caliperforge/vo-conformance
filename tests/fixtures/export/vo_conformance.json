@@ -1,0 +1,63 @@
+{
+  "metric": "vo_conformance",
+  "title": "VO conformance",
+  "unit": "outcomes per client, service and behaviour per UTC day",
+  "columns": [
+    "day",
+    "client",
+    "service",
+    "behaviour",
+    "outcome",
+    "note"
+  ],
+  "rows": [
+    [
+      "2026-11-21",
+      "pyvo",
+      "CADC",
+      "error_documents",
+      "pass",
+      null
+    ],
+    [
+      "2026-11-21",
+      "astroquery",
+      "CADC",
+      "error_documents",
+      "fail",
+      "HTTPError: Error 400: "
+    ],
+    [
+      "2026-12-20",
+      "pyvo",
+      "ARI",
+      "async_jobs",
+      "fail",
+      "timeout after 120 s"
+    ],
+    [
+      "2026-12-20",
+      "astroquery",
+      "ARI",
+      "async_jobs",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-20",
+      "astroquery",
+      "MAST",
+      "error_documents",
+      "service down",
+      "HTTP 503"
+    ]
+  ],
+  "behaviours": {
+    "error_documents": "the client's error holds the service's message, e.g. “table not found”.",
+    "async_jobs": "the client submits an async TAP query and reads its result."
+  },
+  "run_at": "2026-12-20T06:12:03Z",
+  "source": "https://github.com/caliperforge/vo-conformance/tree/main/results",
+  "definition": "Every row of caliperforge/vo-conformance results/<day>.jsonl for the 30 UTC days to today, in file order: the day, the client, the service, the behaviour, its outcome (pass, fail, not supported or service down) and its note. behaviours holds the README description of each behaviour in the rows, and run_at the commit time of the newest results file.",
+  "caveat": "A day the daily run committed no results file has no rows. Notes are as the runner wrote them, and null where it wrote none."
+}
