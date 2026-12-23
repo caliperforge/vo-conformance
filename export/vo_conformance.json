@@ -12,150 +12,6 @@
   ],
   "rows": [
     [
-      "2026-11-23",
-      "pyvo",
-      "CADC",
-      "async_jobs",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "pyvo",
-      "IRSA",
-      "async_jobs",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "pyvo",
-      "ARI",
-      "async_jobs",
-      "fail",
-      "timeout after 120 s"
-    ],
-    [
-      "2026-11-23",
-      "pyvo",
-      "MAST",
-      "async_jobs",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "CADC",
-      "async_jobs",
-      "fail",
-      null
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "IRSA",
-      "async_jobs",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "ARI",
-      "async_jobs",
-      "fail",
-      "timeout after 120 s"
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "MAST",
-      "async_jobs",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "pyvo",
-      "CADC",
-      "datalink_cutout",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "CADC",
-      "datalink_cutout",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "pyvo",
-      "CADC",
-      "error_documents",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "pyvo",
-      "IRSA",
-      "error_documents",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "pyvo",
-      "ARI",
-      "error_documents",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "pyvo",
-      "MAST",
-      "error_documents",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "CADC",
-      "error_documents",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "IRSA",
-      "error_documents",
-      "fail",
-      "ValueError: No table found"
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "ARI",
-      "error_documents",
-      "pass",
-      null
-    ],
-    [
-      "2026-11-23",
-      "astroquery",
-      "MAST",
-      "error_documents",
-      "fail",
-      "HTTPError: Error 400: "
-    ],
-    [
       "2026-11-24",
       "pyvo",
       "CADC",
@@ -4106,6 +3962,150 @@
       "error_documents",
       "fail",
       "HTTPError: Error 400: "
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "CADC",
+      "async_jobs",
+      "service down",
+      "HTTP 500 https://ws-cadc.canfar.net/minoc/files/tmp:argus/result_n2cssnlqerv6k2ic.xml"
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "IRSA",
+      "async_jobs",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "ARI",
+      "async_jobs",
+      "fail",
+      "timeout after 120 s"
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "MAST",
+      "async_jobs",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "CADC",
+      "async_jobs",
+      "fail",
+      null
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "IRSA",
+      "async_jobs",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "ARI",
+      "async_jobs",
+      "fail",
+      "timeout after 120 s"
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "MAST",
+      "async_jobs",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "CADC",
+      "datalink_cutout",
+      "fail",
+      "axis 1 spans 0.3 deg, asked 0.2"
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "CADC",
+      "datalink_cutout",
+      "fail",
+      "axis 1 spans 0.3 deg, asked 0.2"
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "CADC",
+      "error_documents",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "IRSA",
+      "error_documents",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "ARI",
+      "error_documents",
+      "fail",
+      "timeout after 120 s"
+    ],
+    [
+      "2026-12-23",
+      "pyvo",
+      "MAST",
+      "error_documents",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "CADC",
+      "error_documents",
+      "pass",
+      null
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "IRSA",
+      "error_documents",
+      "fail",
+      "ValueError: No table found"
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "ARI",
+      "error_documents",
+      "fail",
+      "timeout after 120 s"
+    ],
+    [
+      "2026-12-23",
+      "astroquery",
+      "MAST",
+      "error_documents",
+      "fail",
+      "HTTPError: Error 400: "
     ]
   ],
   "behaviours": {
@@ -4113,7 +4113,7 @@
     "datalink_cutout": "a cutout gets the pixels around a target without downloading the whole image. pyvo (`DatalinkRecord.processed`) and astroquery (`Cadc.get_image_list`) each take one CADC image from its ObsCore table, follow the image's DataLink to its `#cutout` SODA service and ask for a circle of radius 0.1° around the image centre.",
     "error_documents": "a failed query is the most common thing users hit, and the service's own error message is what tells them why. pyvo (`TAPService.run_sync`) and astroquery (`TapPlus.launch_job`) each send CADC, IRSA, ARI and MAST a sync TAP query on a table that does not exist. The check first fetches the service's raw error response and takes its message: the text of the `QUERY_STATUS` `ERROR` INFO when the response is a VOTable, or the whole body otherwise."
   },
-  "run_at": "2026-12-22T18:00:04Z",
+  "run_at": "2026-12-23T17:53:52Z",
   "source": "https://github.com/caliperforge/vo-conformance/tree/main/results",
   "definition": "Every row of caliperforge/vo-conformance results/<day>.jsonl for the 30 UTC days to today, in file order: the day, the client, the service, the behaviour, its outcome (pass, fail, not supported or service down) and its note. behaviours holds the README description of each behaviour in the rows, and run_at the commit time of the newest results file.",
   "caveat": "A day the daily run committed no results file has no rows. Notes are as the runner wrote them, and null where it wrote none."
